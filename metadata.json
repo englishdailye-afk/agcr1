@@ -1,0 +1,6 @@
+{
+  "name": "Alirgaon College — Pre-Test Result 2026",
+  "description": "Official student result portal and printable marksheet generator for Alirgaon College Pre-Test Examination 2026 (Humanities Group).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
